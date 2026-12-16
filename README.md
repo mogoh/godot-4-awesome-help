@@ -44,6 +44,7 @@ The same goes for bad sorted stuff.
 - https://kidscancode.org/godot_recipes/4.x/ (not only for kids)
 - https://www.somethinglikegames.de/
 - https://www.gdquest.com/tutorial/godot/ (not up to date, but good quality)
+- https://christutorials.com/docs/
 
 ## Community figures
 
